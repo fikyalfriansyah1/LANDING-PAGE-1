@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KyyzyCart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Roboto', sans-serif; }
+    body { line-height: 1.6; background-color: #f4f4f4; }
+
+    header { background: #15314f; color: #fff; padding: 60px 20px; text-align: center; }
+    header h1 { font-size: 2.5em; margin-bottom: 10px; }
+    header p { font-size: 1.2em; margin-bottom: 20px; }
+    .btn-primary { background: #fff; color: #15314f; padding: 12px 25px; text-decoration: none; font-weight: bold; border-radius: 5px; transition: 0.3s; }
+    .btn-primary:hover { background: #ffe6e1; }
+
+    
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 40px 20px; }
+    .product-card { background: #fff; border-radius: 10px; padding: 20px; text-align: center; transition: 0.3s; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+    .product-card img { width: 100%; border-radius: 10px; margin-bottom: 15px; }
+    .product-card h3 { margin-bottom: 10px; }
+    .product-card p { color: #555; margin-bottom: 15px; }
+    .product-card .btn { background: #15314f; color: #fff; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; transition: 0.3s; }
+    .product-card .btn:hover { background: #15314f; }
+
+    
+    .about { background: #fff; padding: 60px 20px; text-align: center; }
+    .about h2 { margin-bottom: 20px; }
+    .about p { max-width: 700px; margin: auto; color: #555; }
+
+   
+    footer { background: #333; color: #fff; padding: 20px; text-align: center; }
+    footer a { color: #15314f; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+
+   
+    @media(max-width:768px){ header h1{font-size:2em;} }
+  </style>
+</head>
+<body>
+
+  
+  <header>
+    <h1>Promo Spesial KyyzyCart</h1>
+    <p>Dapatkan diskon hingga 50% untuk produk pilihan. Jangan lewatkan kesempatan kalian untuk mendapatkan sneaker terbaru kami!</p>
+    <a href="#products" class="btn-primary">Belanja Sekarang</a>
+  </header>
+
+ 
+  <section id="products" class="products">
+    <div class="product-card">
+      <img src="PRODUK 1.jpg" alt="Produk 1">
+      <h3>NEW BALANCE 530</h3>
+      <p>Harga Mulai Rp. 2.000.000</p>
+      <button class="btn" onclick="addToCart('Produk 1')">Beli Sekarang</button>
+    </div>
+    <div class="product-card">
+      <img src="PRODUK 2.jpg" alt="Produk 2">
+      <h3>AIR JORDAN 1 LOW-WOLF GREY</h3>
+      <p>Harga Mulai Rp. 1.599.000</p>
+      <button class="btn" onclick="addToCart('Produk 2')">Beli Sekarang</button>
+    </div>
+    <div class="product-card">
+      <img src="PRODUK 3.jpg" alt="Produk 3">
+      <h3>PUMA PALERMO SUEDE-WHITE</h3>
+      <p>Harga Mulai Rp. 1.499.000</p>
+      <button class="btn" onclick="addToCart('Produk 3')">Beli Sekarang</button>
+    </div>
+  </section>
+
+  
+  <section class="about">
+    <h2>Tentang Kami</h2>
+    <p>KyyzyCart adalah e-commerce terpercaya dengan berbagai produk berkualitas. Belanja lebih mudah, cepat, dan aman di platform kami.</p>
+  </section>
+
+  
+  <footer>
+    &copy; 2026 E-Commerce Promo. All Rights Reserved. <a href="#">Privacy Policy</a>
+  </footer>
+
+  
+  <script>
+    function addToCart(productName) {
+      alert(productName + " telah ditambahkan ke keranjang!");
+    }
+  </script>
+
+</body>
+</html>
